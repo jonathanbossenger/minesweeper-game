@@ -1,0 +1,65 @@
+
+.wp-block-w0-minesweeper-game {
+	.msw-board {
+		overflow-x: auto;
+		margin: 1em 0;
+	}
+	.msw-table {
+		border-collapse: collapse;
+		margin: 0 auto;
+		user-select: none;
+	}
+	.msw-cell {
+		width: 2.1em;
+		height: 2.1em;
+		font-size: 1.3em;
+		padding: 0;
+		text-align: center;
+		vertical-align: middle;
+		background: #e2e8f0;
+		border: 1px solid #bbb;
+		cursor: pointer;
+		transition: background-color 0.15s;
+		outline: none;
+	}
+	.msw-cell:active {
+		background: #cbd5e1;
+	}
+	.msw-flagged {
+		background: #f5e18d;
+		color: #e98c16;
+	}
+	.msw-revealed {
+		background: #fff;
+		cursor: default;
+		font-weight: bold;
+		color: #202020;
+	}
+	.msw-exploded {
+		background: #f87171;
+		color: #fff;
+		font-weight: bold;
+		animation: msw-explode 0.5s;
+	}
+	@keyframes msw-explode {
+		0% { background-color: #fff; }
+		100% { background-color: #f87171; }
+	}
+	.msw-info {
+		text-align: center;
+		font-size: 1.1em;
+		margin: 0.8em 0 0.2em 0;
+	}
+	.msw-win {
+		color: #059669;
+		font-weight: bold;
+	}
+	.msw-lose {
+		color: #b91c1c;
+		font-weight: bold;
+	}
+	.msw-status {
+		color: #636363;
+	}
+}
+	
